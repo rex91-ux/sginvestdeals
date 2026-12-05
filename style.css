@@ -611,3 +611,6 @@ h3.ch+.cgrid{margin-top:12px}
   .pan small{margin-left:0}
   .pa{margin:0 -6px;padding:10px 6px!important}
 }
+
+.mono.has-logo{background-color:#fff;background-size:78% auto;background-repeat:no-repeat;background-position:center;
+  color:transparent;box-shadow:0 0 0 1px var(--rule)}
